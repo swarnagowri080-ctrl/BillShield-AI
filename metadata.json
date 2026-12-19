@@ -1,0 +1,6 @@
+{
+  "name": "BillShield AI - Hospital Bill Forensic Auditor & Overcharge Buster",
+  "description": "Educational hospital bill forensic review prototype that extracts billing details, runs transparent audit rules, and generates clarification reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
